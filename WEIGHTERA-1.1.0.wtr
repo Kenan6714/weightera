@@ -1,0 +1,459 @@
+{
+  "format": "WEIGHTERA-LIB-2",
+  "version": "1.1.0",
+  "refs": [
+    {
+      "id": "lib-mersen-100-open",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG389P",
+        "CG651",
+        "CG607",
+        "CG657",
+        "CG677",
+        "MC837"
+      ],
+      "layout": "ring",
+      "label": "AC açık asenkron · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|AC open induction · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|Asynchrone ouvert CA · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|AC Asynchron offen · Steel/Bronze · 12–16 A/cm² · 15–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-closed",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D"
+      ],
+      "layout": "ring",
+      "label": "AC tam kapalı asenkron · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|AC enclosed induction · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|Asynchrone fermé CA · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|AC Asynchron geschlossen · Steel/CuNi · 6–8 A/cm² · 15–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-lift",
+      "maker": "Mersen",
+      "codes": [
+        "MC79P",
+        "CG957"
+      ],
+      "layout": "ring",
+      "label": "AC kömür kaldırmalı · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|AC brush lifting · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|CA relève-balais · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|AC Bürstenabhebung · Steel/Bronze · 25–30 A/cm² · 20–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-fast",
+      "maker": "Mersen",
+      "codes": [
+        "EG389P",
+        "EG34D",
+        "M9426"
+      ],
+      "layout": "ring",
+      "label": "AC hızlı asenkron pompa/fan · Bronze · 8–10 A/cm² · ≤50 m/s|AC fast induction pump/fan · Bronze · 8–10 A/cm² · ≤50 m/s|CA asynchrone pompe/ventilateur rapide · Bronze · 8–10 A/cm² · ≤50 m/s|AC schnelle Asynchronpumpe/Lüfter · Bronze · 8–10 A/cm² · ≤50 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-wind",
+      "maker": "Mersen",
+      "codes": [
+        "M8295",
+        "M9426",
+        "CG626"
+      ],
+      "layout": "ring",
+      "label": "AC rüzgâr jeneratörü · Steel-Carbon · 12–15 A/cm² · 45 m/s|AC wind generator · Steel-Carbon · 12–15 A/cm² · 45 m/s|CA éolienne · Steel-Carbon · 12–15 A/cm² · 45 m/s|AC Windgenerator · Steel-Carbon · 12–15 A/cm² · 45 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-industrial",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG313",
+        "EG367",
+        "EG389P"
+      ],
+      "layout": "arm",
+      "label": "DC genel hızlı motor · 110–750 V · 8–12 A/cm² · 20–45 m/s|DC general high speed · 110–750 V · 8–12 A/cm² · 20–45 m/s|CC moteur rapide · 110–750 V · 8–12 A/cm² · 20–45 m/s|DC Schnelllauf · 110–750 V · 8–12 A/cm² · 20–45 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.15"
+    },
+    {
+      "id": "lib-mersen-100-traction",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG7099",
+        "EG387",
+        "EG9599",
+        "EG8067"
+      ],
+      "layout": "arm",
+      "label": "DC hafif cer · 40–50 m/s|DC light traction · 40–50 m/s|CC traction légère · 40–50 m/s|DC Leichttraktion · 40–50 m/s",
+      "lo": 30,
+      "hi": 40,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.16"
+    },
+    {
+      "id": "lib-sch-hydro-110",
+      "maker": "Schunk",
+      "codes": [
+        "E46F3"
+      ],
+      "layout": "ring",
+      "label": "Hidroelektrik bilezik · 5–14 A/cm² · 30 m/s|Hydro ring · 5–14 A/cm² · 30 m/s|Bague hydraulique · 5–14 A/cm² · 30 m/s|Wasserkraft Schleifring · 5–14 A/cm² · 30 m/s",
+      "lo": 20.0,
+      "hi": 20.0,
+      "source": "Schunk · Application Recommendations · p.4 · 200 hPa"
+    },
+    {
+      "id": "lib-sch-hydrodry-110",
+      "maker": "Schunk",
+      "codes": [
+        "E468"
+      ],
+      "layout": "ring",
+      "label": "Hidroelektrik düşük nem · 5–14 A/cm² · 30 m/s|Hydro low humidity · 5–14 A/cm² · 30 m/s|Hydraulique faible humidité · 5–14 A/cm² · 30 m/s|Wasserkraft trocken · 5–14 A/cm² · 30 m/s",
+      "lo": 20.0,
+      "hi": 20.0,
+      "source": "Schunk · Application Recommendations · p.4 · 200 hPa"
+    },
+    {
+      "id": "lib-sch-hydroc-110",
+      "maker": "Schunk",
+      "codes": [
+        "E55"
+      ],
+      "layout": "arm",
+      "label": "Hidroelektrik kolektör · 3–12 A/cm² · 30 m/s|Hydro commutator · 3–12 A/cm² · 30 m/s|Collecteur hydraulique · 3–12 A/cm² · 30 m/s|Wasserkraft Kollektor · 3–12 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.4 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-hydroh-110",
+      "maker": "Schunk",
+      "codes": [
+        "HG2634",
+        "HG6634"
+      ],
+      "layout": "ring",
+      "label": "Hidroelektrik bilezik · 3–10 A/cm² · 60 m/s|Hydro ring · 3–10 A/cm² · 60 m/s|Bague hydraulique · 3–10 A/cm² · 60 m/s|Wasserkraft Schleifring · 3–10 A/cm² · 60 m/s",
+      "lo": 16.0,
+      "hi": 16.0,
+      "source": "Schunk · Application Recommendations · p.4 · 160 hPa"
+    },
+    {
+      "id": "lib-sch-thermal-110",
+      "maker": "Schunk",
+      "codes": [
+        "E46F3"
+      ],
+      "layout": "ring",
+      "label": "Termik santral oluksuz · 5–12 A/cm² · ≤60 m/s|Thermal plain ring · 5–12 A/cm² · ≤60 m/s|Centrale thermique bague lisse · 5–12 A/cm² · ≤60 m/s|Wärmekraftwerk glatter Ring · 5–12 A/cm² · ≤60 m/s",
+      "lo": 16.0,
+      "hi": 16.0,
+      "source": "Schunk · Application Recommendations · p.5 · 160 hPa"
+    },
+    {
+      "id": "lib-sch-thermal2-110",
+      "maker": "Schunk",
+      "codes": [
+        "E104"
+      ],
+      "layout": "ring",
+      "label": "Termik santral oluksuz · 5–14 A/cm² · 80 m/s|Thermal plain ring · 5–14 A/cm² · 80 m/s|Centrale thermique bague lisse · 5–14 A/cm² · 80 m/s|Wärmekraftwerk glatter Ring · 5–14 A/cm² · 80 m/s",
+      "lo": 13.0,
+      "hi": 13.0,
+      "source": "Schunk · Application Recommendations · p.5 · 130 hPa"
+    },
+    {
+      "id": "lib-sch-open-110",
+      "maker": "Schunk",
+      "codes": [
+        "C70"
+      ],
+      "layout": "ring",
+      "label": "Açık makine çelik/bronz · 12–20 A/cm² · 30 m/s|Open steel/bronze · 12–20 A/cm² · 30 m/s|Ouvert acier/bronze · 12–20 A/cm² · 30 m/s|Offen Stahl/Bronze · 12–20 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.6 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-closed-110",
+      "maker": "Schunk",
+      "codes": [
+        "K14Z3"
+      ],
+      "layout": "ring",
+      "label": "Kapalı makine çelik · 12–20 A/cm² · 30 m/s|Enclosed steel · 12–20 A/cm² · 30 m/s|Fermé acier · 12–20 A/cm² · 30 m/s|Geschlossen Stahl · 12–20 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.6 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-schrage-110",
+      "maker": "Schunk",
+      "codes": [
+        "C80X"
+      ],
+      "layout": "ring",
+      "label": "Schrage bilezik · 8–18 A/cm² · 30 m/s|Schrage ring · 8–18 A/cm² · 30 m/s|Bague Schrage · 8–18 A/cm² · 30 m/s|Schrage Schleifring · 8–18 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.6 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-fan-110",
+      "maker": "Schunk",
+      "codes": [
+        "F61"
+      ],
+      "layout": "arm",
+      "label": "Fan düşük yük ≤4 kömür/kutup · 1–8 A/cm² · 30 m/s|Fan low load ≤4 brushes/pole · 1–8 A/cm² · 30 m/s|Ventilateur faible charge ≤4 balais/pôle · 1–8 A/cm² · 30 m/s|Lüfter Teillast ≤4 Bürsten/Pol · 1–8 A/cm² · 30 m/s",
+      "lo": 20.0,
+      "hi": 20.0,
+      "source": "Schunk · Application Recommendations · p.3 · 200 hPa"
+    },
+    {
+      "id": "lib-sch-fan2-110",
+      "maker": "Schunk",
+      "codes": [
+        "E49X"
+      ],
+      "layout": "arm",
+      "label": "Fan zor komütasyon · 4–16 A/cm² · 40 m/s|Fan difficult commutation · 4–16 A/cm² · 40 m/s|Ventilateur commutation difficile · 4–16 A/cm² · 40 m/s|Lüfter schwierige Kommutierung · 4–16 A/cm² · 40 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.3 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-elev-110",
+      "maker": "Schunk",
+      "codes": [
+        "E49"
+      ],
+      "layout": "arm",
+      "label": "Asansör · 5–12 A/cm² · 30 m/s|Elevator · 5–12 A/cm² · 30 m/s|Ascenseur · 5–12 A/cm² · 30 m/s|Aufzug · 5–12 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.3 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-elev2-110",
+      "maker": "Schunk",
+      "codes": [
+        "E101"
+      ],
+      "layout": "arm",
+      "label": "Asansör · 4–16 A/cm² · 30 m/s|Elevator · 4–16 A/cm² · 30 m/s|Ascenseur · 4–16 A/cm² · 30 m/s|Aufzug · 4–16 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.3 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-press-110",
+      "maker": "Schunk",
+      "codes": [
+        "E101"
+      ],
+      "layout": "arm",
+      "label": "Pres tahriki · 4–16 A/cm² · 40 m/s|Press drive · 4–16 A/cm² · 40 m/s|Presse · 4–16 A/cm² · 40 m/s|Pressenantrieb · 4–16 A/cm² · 40 m/s",
+      "lo": 35.0,
+      "hi": 35.0,
+      "source": "Schunk · Application Recommendations · p.5 · 350 hPa"
+    },
+    {
+      "id": "lib-sch-wind-110",
+      "maker": "Schunk",
+      "codes": [
+        "E46X"
+      ],
+      "layout": "arm",
+      "label": "Rüzgâr türbini DC kanat ayarı · 5–14 A/cm² · 30 m/s|Wind DC pitch · 5–14 A/cm² · 30 m/s|Éolienne calage CC · 5–14 A/cm² · 30 m/s|Wind DC Pitch · 5–14 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.7 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-wind2-110",
+      "maker": "Schunk",
+      "codes": [
+        "E106"
+      ],
+      "layout": "arm",
+      "label": "DC kanat ayarı zor komütasyon · 5–16 A/cm² · 30 m/s|DC pitch difficult commutation · 5–16 A/cm² · 30 m/s|Calage CC commutation difficile · 5–16 A/cm² · 30 m/s|DC Pitch schwierige Kommutierung · 5–16 A/cm² · 30 m/s",
+      "lo": 25.0,
+      "hi": 25.0,
+      "source": "Schunk · Application Recommendations · p.7 · 250 hPa"
+    },
+    {
+      "id": "lib-sch-rail-110",
+      "maker": "Schunk",
+      "codes": [
+        "E64Z4"
+      ],
+      "layout": "arm",
+      "label": "AC kolektörlü cer · 5–12 A/cm² · 50 m/s|AC commutator traction · 5–12 A/cm² · 50 m/s|Traction CA collecteur · 5–12 A/cm² · 50 m/s|AC Kollektor Traktion · 5–12 A/cm² · 50 m/s",
+      "lo": 30.0,
+      "hi": 30.0,
+      "source": "Schunk · Application Recommendations · p.8 · 300 hPa"
+    },
+    {
+      "id": "lib-sch-rail2-110",
+      "maker": "Schunk",
+      "codes": [
+        "E88X",
+        "E84S",
+        "E141"
+      ],
+      "layout": "arm",
+      "label": "Dizel elektrik lokomotif DC motor · 5–12 A/cm² · 50 m/s|Diesel electric locomotive DC motor · 5–12 A/cm² · 50 m/s|Locomotive diesel électrique moteur CC · 5–12 A/cm² · 50 m/s|Dieselelektrische Lok DC Motor · 5–12 A/cm² · 50 m/s",
+      "lo": 35.0,
+      "hi": 35.0,
+      "source": "Schunk · Application Recommendations · p.8 · 350 hPa"
+    },
+    {
+      "id": "lib-sch-tram-110",
+      "maker": "Schunk",
+      "codes": [
+        "E50X"
+      ],
+      "layout": "arm",
+      "label": "DC kıyıcılı tramvay/metro · 5–12 A/cm² · 30 m/s|DC chopper tram/metro · 5–12 A/cm² · 30 m/s|Tram/métro CC hacheur · 5–12 A/cm² · 30 m/s|DC Chopper Tram/U-Bahn · 5–12 A/cm² · 30 m/s",
+      "lo": 35.0,
+      "hi": 35.0,
+      "source": "Schunk · Application Recommendations · p.8 · 350 hPa"
+    },
+    {
+      "id": "lib-mo-ind-110",
+      "maker": "Morgan",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Endüstriyel · çoğu kalite|General · Industrial · most grades|Général · Industrie · majorité des nuances|Allgemein · Industrie · übliche Sorten",
+      "lo": 17.65197,
+      "hi": 20.593965,
+      "source": "Morgan · Technical Handbook · Spring Pressure · PDF 7 · 180–210 gf/cm²"
+    },
+    {
+      "id": "lib-mo-tr-110",
+      "maker": "Morgan",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Cer motoru|General · Traction motor|Général · Moteur de traction|Allgemein · Fahrmotor",
+      "lo": 27.45862,
+      "hi": 48.052585,
+      "source": "Morgan · Technical Handbook · Spring Pressure · PDF 7 · 280–490 gf/cm²"
+    },
+    {
+      "id": "lib-hc-dc-110",
+      "maker": "Helwig Carbon",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Endüstriyel DC|General · Industrial DC|Général · CC industriel|Allgemein · Industrie DC",
+      "lo": 27.579029,
+      "hi": 41.368544,
+      "source": "Helwig Carbon · Pocket Guide · p.12 · 4–6 psi"
+    },
+    {
+      "id": "lib-hc-ring-110",
+      "maker": "Helwig Carbon",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "ring",
+      "label": "Genel · Bilezikli asenkron / senkron|General · WRIM / synchronous rings|Général · Bagues asynchrone / synchrone|Allgemein · Schleifringläufer / Synchronringe",
+      "lo": 24.131651,
+      "hi": 31.026408,
+      "source": "Helwig Carbon · Pocket Guide · p.12 · 3.5–4.5 psi"
+    },
+    {
+      "id": "lib-hc-turbo-110",
+      "maker": "Helwig Carbon",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "ring",
+      "label": "Genel · Hızlı türbin yumuşak grafit|General · Fast turbine soft graphite|Général · Turbine rapide graphite tendre|Allgemein · Schnellturbine Weichgraphit",
+      "lo": 17.236893,
+      "hi": 24.131651,
+      "source": "Helwig Carbon · Pocket Guide · p.12 · 2.5–3.5 psi"
+    },
+    {
+      "id": "lib-hc-tr-110",
+      "maker": "Helwig Carbon",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Cer motoru|General · Traction motor|Général · Moteur de traction|Allgemein · Fahrmotor",
+      "lo": 34.473786,
+      "hi": 55.158058,
+      "source": "Helwig Carbon · Pocket Guide · p.12 · 5–8 psi"
+    },
+    {
+      "id": "lib-ec-stationary-110",
+      "maker": "Electrographite Carbon Co.",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Sabit kolektörlü makine|General · Stationary commutator|Général · Collecteur stationnaire|Allgemein · Stationäre Kollektormaschine",
+      "lo": 18.0,
+      "hi": 20.0,
+      "source": "Electrographite Carbon Co. · Brush Pressure · 180–200 cN/cm²"
+    },
+    {
+      "id": "lib-ec-rings-110",
+      "maker": "Electrographite Carbon Co.",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "ring",
+      "label": "Genel · Bilezikli motor|General · Slip ring motor|Général · Moteur à bagues|Allgemein · Schleifringmotor",
+      "lo": 20.0,
+      "hi": 25.0,
+      "source": "Electrographite Carbon Co. · Brush Pressure · 200–250 cN/cm²"
+    },
+    {
+      "id": "lib-ec-tr-110",
+      "maker": "Electrographite Carbon Co.",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "arm",
+      "label": "Genel · Cer motoru|General · Traction motor|Général · Moteur de traction|Allgemein · Fahrmotor",
+      "lo": 30.0,
+      "hi": 50.0,
+      "source": "Electrographite Carbon Co. · Brush Pressure · 300–500 cN/cm²"
+    },
+    {
+      "id": "lib-ec-turbo-110",
+      "maker": "Electrographite Carbon Co.",
+      "codes": [
+        "GENERAL"
+      ],
+      "layout": "ring",
+      "label": "Genel · Turbo jeneratör|General · Turbogenerator|Général · Turboalternateur|Allgemein · Turbogenerator",
+      "lo": 13.0,
+      "hi": 15.0,
+      "source": "Electrographite Carbon Co. · Brush Pressure · 130–150 cN/cm²"
+    }
+  ]
+}
