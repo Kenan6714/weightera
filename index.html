@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071d34"><title>WEIGHTERA · Destek</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f6;color:#122d44;font:16px/1.55 system-ui,sans-serif}
+header{background:radial-gradient(ellipse at 80% 90%,#11536a,transparent 52%),#071d34;color:white}
+main,nav,.hero,footer{width:min(94%,980px);margin:auto}nav,.hero,footer{display:flex;align-items:center;justify-content:space-between;gap:18px}
+nav{padding:22px 0;border-bottom:1px solid #ffffff28}nav strong{letter-spacing:3px}select{font:inherit;color:white;border:1px solid #7ea2b4;border-radius:8px;padding:6px 10px;background:#0b2843}
+.hero{padding:44px 0 74px}h1{font-size:clamp(31px,5vw,52px);line-height:1.1;margin:10px 0 15px;letter-spacing:-1.3px}
+.hero p{color:#c6dee7;margin:0;max-width:510px}.logo{width:26%;aspect-ratio:382/156;background:url(logo.png) 47.61% 33.02% /209.42% auto no-repeat;flex-shrink:0}
+main{margin-top:-32px;display:grid;grid-template-columns:1.5fr 1fr;gap:18px}
+article{background:white;border-radius:18px;padding:clamp(18px,3vw,32px);box-shadow:0 6px 22px #1834510b}
+aside{display:grid;gap:18px;align-content:start}h2{line-height:1.25;font-size:22px;margin:6px 0 14px}
+ol{padding:0;list-style:none;counter-reset:step}li{position:relative;padding:12px 0 16px 48px;counter-increment:step}
+li:before{content:'0' counter(step);position:absolute;left:0;top:10px;border-radius:10px;padding:5px 8px;background:#e0f5f3;color:#07685f;font-weight:700;font-size:14px}
+article p,li{color:#496077}small{color:#16706d;font-weight:750;letter-spacing:1px}header small{color:#73e2d3}
+a{color:#055e61}button,.open{display:block;font:inherit;font-weight:650;background:#006964;color:white;border:0;text-align:center;text-decoration:none;padding:13px;border-radius:10px;cursor:pointer;width:100%}
+.open{background:#e4f4f2;color:#005853}summary{cursor:pointer;font-weight:650}details{margin-top:20px;border-top:1px solid #dde6ed;padding-top:16px}
+footer{font-size:13px;padding:26px 0 38px;color:#52697d;flex-wrap:wrap}footer a{color:inherit}
+@media(max-width:700px){main{grid-template-columns:1fr}.logo{display:none}.hero{padding:32px 4px 62px}nav{padding:16px 4px}nav strong{letter-spacing:1px}h2{font-size:20px}}
+</style>
+<header><nav><strong>WEIGHTERA</strong><select id="locale" aria-label="Language"><option value="tr">Türkçe</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option></select></nav>
+<div class="hero"><div><small data-i="0"></small><h1 data-i="1"></h1><p data-i="2"></p></div><div class="logo"></div></div></header>
+<main><article><small>WI-FI</small><h2 data-i="3"></h2><ol><li data-i="4"></li><li data-i="5"></li><li data-i="6"></li></ol><a class="open" href="http://olcum.wifi/" rel="noreferrer">olcum.wifi ↗</a>
+<details><summary data-i="7"></summary><p data-i="8"></p></details></article>
+<aside><article><small>V1.0.0</small><h2 data-i="9"></h2><p data-i="10"></p><button id="save" data-i="11"></button></article>
+<article><small data-i="12"></small><h2 data-i="13"></h2><p data-i="14"></p></article></aside></main>
+<footer><span>WEIGHTERA　 /　17.12.2026</span><a href="https://github.com/Kenan6714/weightera" rel="noreferrer">GitHub ↗</a></footer>
+<noscript>WEIGHTERA Wi-Fi → http://olcum.wifi/</noscript>
+<script>
+const copy={
+tr:['ÜRÜN DESTEĞİ','Kurulum ve güncellemeler','İnternete bağlıyken kılavuzu indirin. Ölçüm için WEIGHTERA ağına geçin.','Cihaza bağlanın','Cihazın ölçüm menüsünde Wi-Fi anahtarını açın.','Telefon veya bilgisayarınızın Wi-Fi ayarlarından WEIGHTERA ağını seçin. İnternet bağlantısı olmadığına dair uyarı çıkarsa bağlı kalın.','Tarayıcınızda http://olcum.wifi/ adresini açın. Dilinizi ve ölçüm türünü seçin.','Sayfa açılmıyor mu?','WEIGHTERA ağına bağlı olduğunuzu kontrol edin. Adresi http:// ile başlayarak normal tarayıcınıza yazın. Bu destek sayfasına geri dönmek için yeniden internete bağlanın.','Çevrimdışı kılavuz','Bağlantı adımlarını küçük bir metin dosyası olarak kaydedin.','↓ Kılavuzu indir (.txt)','YAYIN DURUMU','Kömür kütüphanesi','Henüz indirilebilir bir kütüphane paketi yok. Yeni sürümleri bu sayfada bulabilirsiniz.'],
+en:['PRODUCT SUPPORT','Setup and updates','Download the guide while online. Switch to the WEIGHTERA network to take measurements.','Connect to your device','Turn on Wi-Fi in the measurement menu on the device.','Select WEIGHTERA in the Wi-Fi settings on your phone or computer. Stay connected if a no-internet warning appears.','Open http://olcum.wifi/ in your browser. Select your language and measurement type.','Page not opening?','Check that you are connected to WEIGHTERA. Type the address starting with http:// in your regular browser. Reconnect to the internet to revisit this support page.','Offline guide','Save the connection steps as a small text file.','↓ Download guide (.txt)','RELEASE STATUS','Carbon brush library','No library package is available yet. Future releases will appear here.'],
+fr:['ASSISTANCE','Installation et mises à jour','Téléchargez le guide en ligne. Pour mesurer, passez au réseau WEIGHTERA.','Connexion à l’appareil','Activez le Wi-Fi dans le menu de mesure de l’appareil.','Sélectionnez WEIGHTERA dans les réglages Wi-Fi du téléphone ou de l’ordinateur. Restez connecté même si le réseau est indiqué sans Internet.','Ouvrez http://olcum.wifi/ dans le navigateur. Choisissez la langue et le type de mesure.','La page ne s’ouvre pas ?','Vérifiez la connexion au réseau WEIGHTERA. Saisissez l’adresse avec http:// dans votre navigateur habituel. Reconnectez-vous à Internet pour consulter cette page d’assistance.','Guide hors ligne','Enregistrez les étapes de connexion dans un fichier texte.','↓ Télécharger le guide (.txt)','PUBLICATION','Bibliothèque de balais','Aucun fichier de bibliothèque disponible pour le moment. Les prochaines versions seront publiées ici.'],
+de:['PRODUKTSUPPORT','Einrichtung und Updates','Laden Sie die Anleitung online herunter. Wechseln Sie zum Messen ins WEIGHTERA-Netz.','Gerät verbinden','Aktivieren Sie WLAN im Messmenü des Geräts.','Wählen Sie WEIGHTERA in den WLAN-Einstellungen Ihres Telefons oder Computers. Bleiben Sie auch bei einer Warnung über fehlenden Internetzugang verbunden.','Öffnen Sie http://olcum.wifi/ im Browser. Wählen Sie Ihre Sprache und die Messart.','Die Seite öffnet sich nicht?','Prüfen Sie die Verbindung mit WEIGHTERA. Geben Sie die Adresse mit http:// im normalen Browser ein. Für diese Supportseite benötigen Sie wieder Internetzugang.','Offline-Anleitung','Speichern Sie die Verbindungsschritte als Textdatei.','↓ Anleitung laden (.txt)','VERFÜGBARKEIT','Kohlebürstenbibliothek','Derzeit ist kein Bibliothekspaket verfügbar. Neue Versionen finden Sie hier.']
+};
+const menu=document.querySelector('select');
+function show(lang){
+ document.documentElement.lang=menu.value=lang;
+ const t=copy[lang];document.title='WEIGHTERA · '+t[1];
+ document.querySelectorAll('[data-i]').forEach(el=>el.textContent=t[el.dataset.i]);
+}
+menu.onchange=()=>show(menu.value);
+const lang=navigator.language.slice(0,2);
+show(Object.hasOwn(copy,lang)?lang:'tr');
+document.querySelector('#save').onclick=()=>{
+ const t=copy[menu.value],a=document.createElement('a');
+ const body=['WEIGHTERA  /  '+t[9]+'  v1.0.0',t[3],...t.slice(4,7).map((x,i)=>(i+1)+'. '+x),t[7],t[8],'https://kenan6714.github.io/weightera/'].join('\r\n\r\n');
+ a.href=URL.createObjectURL(new Blob(['\ufeff',body],{type:'text/plain;charset=utf-8'}));
+ a.download='WEIGHTERA-'+menu.value+'-1.0.0.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),20000);
+};
+</script></html>
