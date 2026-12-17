@@ -1,0 +1,108 @@
+{
+  "format": "WEIGHTERA-LIB-2",
+  "version": "1.0.0",
+  "refs": [
+    {
+      "id": "lib-mersen-100-open",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG389P",
+        "CG651",
+        "CG607",
+        "CG657",
+        "CG677",
+        "MC837"
+      ],
+      "layout": "ring",
+      "label": "AC açık asenkron · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|AC open induction · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|Asynchrone ouvert CA · Steel/Bronze · 12–16 A/cm² · 15–25 m/s|AC Asynchron offen · Steel/Bronze · 12–16 A/cm² · 15–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-closed",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D"
+      ],
+      "layout": "ring",
+      "label": "AC tam kapalı asenkron · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|AC enclosed induction · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|Asynchrone fermé CA · Steel/CuNi · 6–8 A/cm² · 15–25 m/s|AC Asynchron geschlossen · Steel/CuNi · 6–8 A/cm² · 15–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-lift",
+      "maker": "Mersen",
+      "codes": [
+        "MC79P",
+        "CG957"
+      ],
+      "layout": "ring",
+      "label": "AC kömür kaldırmalı · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|AC brush lifting · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|CA relève-balais · Steel/Bronze · 25–30 A/cm² · 20–25 m/s|AC Bürstenabhebung · Steel/Bronze · 25–30 A/cm² · 20–25 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-fast",
+      "maker": "Mersen",
+      "codes": [
+        "EG389P",
+        "EG34D",
+        "M9426"
+      ],
+      "layout": "ring",
+      "label": "AC hızlı asenkron pompa/fan · Bronze · 8–10 A/cm² · ≤50 m/s|AC fast induction pump/fan · Bronze · 8–10 A/cm² · ≤50 m/s|CA asynchrone pompe/ventilateur rapide · Bronze · 8–10 A/cm² · ≤50 m/s|AC schnelle Asynchronpumpe/Lüfter · Bronze · 8–10 A/cm² · ≤50 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-wind",
+      "maker": "Mersen",
+      "codes": [
+        "M8295",
+        "M9426",
+        "CG626"
+      ],
+      "layout": "ring",
+      "label": "AC rüzgâr jeneratörü · Steel-Carbon · 12–15 A/cm² · 45 m/s|AC wind generator · Steel-Carbon · 12–15 A/cm² · 45 m/s|CA éolienne · Steel-Carbon · 12–15 A/cm² · 45 m/s|AC Windgenerator · Steel-Carbon · 12–15 A/cm² · 45 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.17"
+    },
+    {
+      "id": "lib-mersen-100-industrial",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG313",
+        "EG367",
+        "EG389P"
+      ],
+      "layout": "arm",
+      "label": "DC genel hızlı motor · 110–750 V · 8–12 A/cm² · 20–45 m/s|DC general high speed · 110–750 V · 8–12 A/cm² · 20–45 m/s|CC moteur rapide · 110–750 V · 8–12 A/cm² · 20–45 m/s|DC Schnelllauf · 110–750 V · 8–12 A/cm² · 20–45 m/s",
+      "lo": 18,
+      "hi": 18,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.15"
+    },
+    {
+      "id": "lib-mersen-100-traction",
+      "maker": "Mersen",
+      "codes": [
+        "EG34D",
+        "EG7099",
+        "EG387",
+        "EG9599",
+        "EG8067"
+      ],
+      "layout": "arm",
+      "label": "DC hafif cer · 40–50 m/s|DC light traction · 40–50 m/s|CC traction légère · 40–50 m/s|DC Leichttraktion · 40–50 m/s",
+      "lo": 30,
+      "hi": 40,
+      "source": "Mersen · Carbon Brushes for Motors and Generators · 1605 · p.16"
+    }
+  ]
+}

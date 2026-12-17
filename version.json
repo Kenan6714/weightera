@@ -1,1 +1,1 @@
-{"product":"WEIGHTERA","guide":"1.0.0","library":null,"firmware":null,"languages":["tr","en","fr","de"]}
+{"product": "WEIGHTERA", "guide": "1.0.0", "library": {"version": "1.0.0", "file": "WEIGHTERA-Mersen-1.0.0.wtr", "format": "WEIGHTERA-LIB-2"}, "firmware": null, "languages": ["tr", "en", "fr", "de"]}
